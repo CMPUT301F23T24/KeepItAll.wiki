@@ -8,7 +8,7 @@ KeepItAll is our new Data storage app which allows a user to Manage all of their
 
 Role | Name | Personal Documents
 -- | -- | --
-Developer | Cohen | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
+Developer | Cohen Calvert | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
 Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
 Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
 Developer | Tristan Asis | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Tristan-Asis]]
