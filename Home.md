@@ -17,3 +17,9 @@ Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag
 <!--EndFragment-->
 </body>
 </html>
+
+## What are our Delivery Goals?
+We have two main release dates in mind, each with a different set of goals prepared for release
+### Halfway Release
+
+
