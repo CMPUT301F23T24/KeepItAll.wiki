@@ -12,7 +12,7 @@ Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Sili
 Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
 Developer | Tristan Asis | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Tristan-Asis]]
 Developer | Aryan Jaggi | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Aryan-Jaggi]]
-Developer | [Name] | [Email]
+Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag-C]]
 <!--EndFragment-->
 </body>
 </html>
