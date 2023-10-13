@@ -9,7 +9,7 @@ Role | Name | Personal Documents
 -- | -- | --
 Developer | Cohen | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
 Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
-Developer | [Name] | [Email]
+Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
 Developer | [Name] | [Email]
 Developer | [Name] | [Email]
 Developer | [Name] | [Email]
