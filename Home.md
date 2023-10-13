@@ -3,14 +3,14 @@ Welcome to the KeepItAll wiki!
 # Meet the team
 <html>
 <body>
-<!--StartFragment--><p dir="auto" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 243, 246); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(10, 12, 16); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">Total Team Size</strong>: [X]</p>
+<!--StartFragment--><p dir="auto" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 243, 246); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(10, 12, 16); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">Total Team Size</strong>: 6</p>
 
 Role | Name | Personal Documents
 -- | -- | --
 Developer | Cohen | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
 Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
 Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
-Developer | [Name] | [Email]
+Developer | Tristan Asis | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Tristan-Asis]]
 Developer | [Name] | [Email]
 Developer | [Name] | [Email]
 Tester | [Name] | [Email]
