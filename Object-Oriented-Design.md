@@ -1,0 +1,11 @@
+# Our Design
+when planning KeepitAll, these are upcoming diagrams represent our foundation to our Object oriented design.
+the UML diagram and CRC cards lay out the basis in which our apps source code will run
+
+# Unified Modeling Language (UML) Diagram
+
+- Image(s) goes here
+
+# CRC Cards
+
+- Image(s) goes here
