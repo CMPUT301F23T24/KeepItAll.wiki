@@ -11,10 +11,8 @@ Developer | Cohen | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Cal
 Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
 Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
 Developer | Tristan Asis | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Tristan-Asis]]
+Developer | Aryan Jaggi | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Aryan-Jaggi]]
 Developer | [Name] | [Email]
-Developer | [Name] | [Email]
-Tester | [Name] | [Email]
-
 <!--EndFragment-->
 </body>
 </html>
