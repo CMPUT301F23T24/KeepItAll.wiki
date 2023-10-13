@@ -8,7 +8,7 @@ Welcome to the KeepItAll wiki!
 Role | Name | Personal Documents
 -- | -- | --
 Developer | Cohen | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
-Developer | [Name] | [Email]
+Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
 Developer | [Name] | [Email]
 Developer | [Name] | [Email]
 Developer | [Name] | [Email]
