@@ -1,5 +1,5 @@
 # What is KeepItAll?
-KeepItAll is our new Data storage app which allows a user to Manage all of their personal items
+KeepItAll is our new Data storage app which allows a user to Manage all of their personal items.
 
 ## Meet the team
 <html>
@@ -17,6 +17,9 @@ Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag
 <!--EndFragment-->
 </body>
 </html>
+
+## What is our Design Process
+for information about our design and how we are organizing, please check out [This | [https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
 
 ## What are our Delivery Goals?
 We have two main release dates in mind, each with a different set of goals prepared for release
