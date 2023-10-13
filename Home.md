@@ -22,4 +22,18 @@ Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag
 We have two main release dates in mind, each with a different set of goals prepared for release
 ### Halfway Release
 - Main classes created and organized
+- User creation system (No authentication)
+- Item creation system
+- Item Deletion system
+- Item Editing system
+- Tag classes created (but potentially not implemented)
+- View Items
+- Prototype UI with most of our required functionality
 
+### Full Release
+- Finalized UI with all desired functionality
+- Ability to sort / organize Items
+- Ability to add tags to Items
+- Ability to Sort by Tags / name / model /... / ect
+- Ability to take pictures and attach pictures to Items
+- Ability to scan items and add the data to the app
