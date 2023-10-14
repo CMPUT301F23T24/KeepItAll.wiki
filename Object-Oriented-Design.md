@@ -4,8 +4,9 @@ the UML diagram and CRC cards lay out the basis in which our apps source code wi
 
 # Unified Modeling Language (UML) Diagram
 
-- Image(s) goes here
+![UML](https://ibb.co/Q9H4rxv https://ibb.co/6J55c47)
 
 # CRC Cards
 
 - Image(s) goes here
+![CRC](https://ibb.co/Q9H4rxv https://ibb.co/6J55c47)
