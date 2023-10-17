@@ -12,7 +12,7 @@
 
 3. ### Break down of Responsibilities:
    * Silin/Karl are going to take the lead in designing the UML and CRC cards
-   * Tristan/Anurag/Aryan/Cohen will be working on setting up the UI plans and Story board
+   * Tristan/Anurag/Aryan/Cohen will be working on setting up the UI plans and StoryBoard
    * Cohen will be working on Backlog
 
 4. ### Backlog:
