@@ -1,5 +1,9 @@
 # What is KeepItAll?
 KeepItAll is our new Data storage app which allows a user to Manage all of their personal items.
+## Features
+### 1.Items Management
+Add New Item: Allows
+
 
 ## Meet the team
 <html>
