@@ -25,7 +25,7 @@ Filter by Tags: Display items associated with specific tags.
 Capture Photos: Use the app's camera feature to take photos and attach them to items.
 Add from Gallery: Select photos from the device gallery to attach to items.
 Delete Photos: Remove any attached photograph from an item.
-### 5. Scanning Features:
+### 5. Scanning
 Serial Number Detection: Automatically recognize serial numbers from photos taken by the app.
 Barcode Recognition: Detect product barcodes to auto-fill product description and details.
 ### 6. User Profile
