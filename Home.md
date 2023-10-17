@@ -12,9 +12,9 @@ Total Estimated Value: View the cumulative estimated value of the items in the l
 Multi-Delete: Select multiple items from the list for deletion.\
 Sort Options: Sort items by date, description, make, or estimated value in both ascending and descending order.\
 Filtering:\
-  -By date range.\
-  -By description keywords.\
-  -By make.
+  - By date range.\
+  - By description keywords.\
+  - By make.
 ### 3. Tags
 Define Tags: Allows owners to create new tags for categorizing items.\
 Assign Tags: Attach one or multiple tags to specific items.\
