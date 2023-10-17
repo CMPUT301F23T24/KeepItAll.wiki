@@ -19,10 +19,10 @@ Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag
 </html>
 
 ## What is our Design Process
-for information about our design and how we are organizing, please check out our [[Object Oriented Design | https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
+For information about our design and how we are organizing, please check out our [[Object Oriented Design | https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
 
 ## What are our Delivery Goals?
-We have two main release dates in mind, each with a different set of goals prepared for release
+We have two main release dates in mind, each with a different set of goals prepared for release.
 ### Halfway Release
 - Main classes created and organized
 - User creation system (No authentication)
