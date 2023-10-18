@@ -22,7 +22,8 @@
 
 5. ### Weekly Goal:
    * We would like to have the UML, Backlog, UI, and StoryBoard done by Wednesday Oct 18th.
-6. Attendance:
+
+6. ### Attendance:
 - Cohen
 - Karl
 - Silin
