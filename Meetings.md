@@ -24,7 +24,7 @@
  
 
 
-# Oct. 18, 2023:
+# Oct. 18, 2023 - Wednesday:
 ## Summary of Meeting:
 
 # 2023 -- --:
