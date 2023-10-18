@@ -2,7 +2,7 @@
 KeepItAll is our new Data storage app which allows a user to Manage all of their personal items.
 ## Features
 ### 1.Items Management
-Add New Item: Allows the owner to add items with details like data of purchase, description, make, model, serial number, estimated value, and a comment.\
+Add New Item: Allows the owner to add items with details like date of purchase, description, make, model, serial number, estimated value, and a comment.\
 View Item Details: View full details of a specific item.\
 Edit Item: Modify any detail of an existing item.\
 Delete Item: Remove an item from the inventory.
