@@ -1,6 +1,7 @@
 # Oct. 11, 2023 - Wednesday:
 
 ## Summary of Meeting:
+
 1. ### Weekly Check-ins:
    * Every Wednesday please attend labs for both attendance and weekly meetings. during these meetings we will be discussing goals / 
      challenges for the following week, Along with presenting to the TA. (we need to show a *working app* each week
@@ -21,7 +22,12 @@
 
 5. ### Weekly Goal:
    * We would like to have the UML, Backlog, UI, and StoryBoard done by Wednesday Oct 18th.
- 
+6. Attendance:
+- Cohen
+- Karl
+- Silin
+- Tristian
+- Aryan
 
 
 # Oct. 18, 2023 - Wednesday:
