@@ -34,14 +34,14 @@
 # Oct. 18, 2023 - Wednesday:
 ## Summary of Meeting:
 
-1. ### Tasks to finish up before Friday
+1. ### Tasks to finish up before Friday:
    * Convert the stories in which we plan to get done in our project part 3 to issues
    * Finish the UI diagram, includes labels, comments, and all expected screens: Tristan, Anurag, Aryan
 
-3. ### Get started on tests early
+3. ### Get started on tests early:
    * ANYTIME a new class or function is created, please create the test functions for it aswell
 
-2. ### Goals to get done by next week
+2. ### Goals to get done by next week:
    * Create the base classes for our app (THESE ARE THE NAMES OF THE CLASSES), including any of the "standard" functions they are required for them:
       * Item - Silin
       * ItemManager - Aryan + Anurag
