@@ -43,11 +43,11 @@
 
 2. ### Goals to get done by next week
    * Create the base classes for our app (THESE ARE THE NAMES OF THE CLASSES), including any of the "standard" functions they are required for them:
-         * Item - Silin
-         * ItemManager - Aryan + Anurag
-         * Tag - Karl
-         * User - Cohen
-         * KeepItAll - Tristan
+      * Item - Silin
+      * ItemManager - Aryan + Anurag
+      * Tag - Karl
+      * User - Cohen
+      * KeepItAll - Tristan
    * THIS INCLUDES BUILDING THE TESTS!!!!!!!!!!
 
 3. ### Attendance:
