@@ -56,6 +56,10 @@
 - Silin
 - Tristian
 
-# 2023 -- --:
+# Oct. 25, 2023 - Wednesday:
 ...
+
+# Nov. 1, 2023 - Wednesday:
+
+
    
