@@ -1,5 +1,10 @@
 # What is KeepItAll?
 KeepItAll is our new Data storage app which allows a user to Manage all of their personal items.
+
+## Project Part 2 - Deliverables
+To see our diagrams, please view [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
+
+
 ## Features
 ### 1.Items Management
 Add New Item: Allows the owner to add items with details like date of purchase, description, make, model, serial number, estimated value, and a comment.\
