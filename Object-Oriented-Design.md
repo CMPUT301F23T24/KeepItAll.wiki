@@ -12,6 +12,32 @@ The UML diagram and CRC cards lay out the basis in which our apps source code wi
 Please zoom in the page to view the image more distinctly.
 ![image](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/72107a7e-e3e8-4c08-84a5-afd989149c4f)
 
+References for images taken:
+treasure chest:
+https://www.flaticon.com/free-icon/treasure-chest_4883370
+
+House:
+https://www.freepik.com/icon/home_9357700
+
+"Back" icon:
+https://www.iconfinder.com/icons/211884/reply_icon
+
+Camera icon:
+https://www.flaticon.com/free-icon/camera_2956744
+
+image icon:
+https://thenounproject.com/icon/images-212328/
+
+Sample item's photographs:
+https://www.cleanpng.com/png-computer-icons-farm-food-1538860/
+https://www.shareicon.net/chicken-meat-bone-outline-bird-animal-outlined-food-hand-drawn-667055
+https://www.freepik.com/icon/fish_66575
+https://www.freepik.com/icon/fruits_2030003
+https://www.flaticon.com/free-icon/vegetable_2329903
+https://www.flaticon.com/free-icon/bread_173902
+https://www.flaticon.com/free-icon/drink_3132691?related_id=3132742&origin=search
 
 
+List icon:
+https://icon-icons.com/icon/file-notes-document/48083
 
