@@ -9,5 +9,6 @@ The UML diagram and CRC cards lay out the basis in which our apps source code wi
 ![CRC Card](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/39471519-d689-4b38-b778-6ba4738ad1aa)
 
 # User Interface Mockups and Storyboard Sequences
-![image](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/6f5ddeea-5f64-4176-810b-d835b0527b66)
+![image](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/fba89549-47fc-4cd4-be5d-137cea6f2234)
+
 
