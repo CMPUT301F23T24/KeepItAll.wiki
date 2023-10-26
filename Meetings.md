@@ -74,6 +74,9 @@
 - Tag Screen: Tristan
 - Item Image Gallery / Change Logo Page: Anurag / Aryan
 
+- Look into how we are going to firestore (dont have to set it up, but a planned document with how we could organize it could help alot)
+  maybe create a google docs for this one - Tristan, Anurag, Aryan
+
 For specifications about what is needed to get done, please view the Wiki / Story board
 
 # Nov. 1, 2023 - Wednesday:
