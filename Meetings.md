@@ -57,7 +57,24 @@
 - Tristian
 
 # Oct. 25, 2023 - Wednesday:
-...
+## Summary of Meeting:
+ - Extra Information, not directly needed:
+ - (Mention about pipelines for extra protection of the branches. they are called "called" actions
+ - (These allow for the code to be tested / run before allowing for a pull, for extra security)
+
+
+- Things to remember to add:
+- Add the JavaDoc for every function (excluding Tests and getters/setters)
+- Remember to add tests for every function
+
+# Main things to get done this week:
+- Add Item / Edit Item UI Screen: Silin
+- View Item / Potentially start homepage: Karl
+- Launch / Login Screen: Cohen
+- Tag Screen: Tristan
+- Item Image Gallery / Change Logo Page: Anurag / Aryan
+
+For specifications about what is needed to get done, please view the Wiki / Story board
 
 # Nov. 1, 2023 - Wednesday:
 
