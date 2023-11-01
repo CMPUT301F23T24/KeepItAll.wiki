@@ -108,14 +108,14 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - DID NOT finish looking into / documentation of fire store
 ## Main things to get done this week:
 
-
+ [x] -> priority
 - FINISH the user registration / unique user login ( Cohen )
 - FINISH the ability to CREATE a new item, and add it to our item Manager (visible on the home screen) ( Silin )
 - FINISH the ability to EDIT an item ( Silin )
 - UPDATE the UML, CRC, and STORYBOARD diagrams ( Anurag, Aryan )
 - UPDATE the DELETE to have a visual indicator (or if we wanna be extra, a little drop-down for it lol) ( Karl )
-- UPDATE the IMAGE GALLERY to allow us to traverse to it ( Karl )
-- UPDATE the CHANGE LOGO page to allow us to traverse to it ( Karl )
+- UPDATE the IMAGE GALLERY to allow us to traverse to it ( Anurag, Aryan)
+- UPDATE the CHANGE LOGO page to allow us to traverse to it ( Anurag, Aryan)
 - UPDATE the HOMEPAGE and general UI overhaul ( Karl )
 - CREATE the TAG UI and functionality (make it so we can "click" to get to this page aswell) ( Tristan )
 - CREATE the base of the fire store ( Anurag, Aryan, Tristan, Cohen )
