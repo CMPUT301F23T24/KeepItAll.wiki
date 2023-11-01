@@ -105,8 +105,17 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 
 - DID NOT finish the Tag UI
 - DID NOT finish looking into / documentation of fire store
-- 
-# Main things to get done this week:
+## Main things to get done this week:
+
+
+- FINISH the user registration / unique user login
+- FINISH the ability to CREATE a new item, and add it to our item Manager (visible on the home screen)
+- FINISH the ability to EDIT an item
+- UPDATE the UML, CRC, and STORYBOARD diagrams
+- UPDATE the DELETE to have a visual indicator (or if we wanna be extra, a little drop-down for it lol)
+- UPDATE the IMAGE GALLERY to allow us to traverse to it
+- UPDATE the CHANGE LOGO page to allow us to traverse to it
+- CREATE the TAG UI and functionality (make it so we can "click" to get to this page)
 
 
  
