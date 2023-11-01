@@ -92,6 +92,32 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - Silin
 - Tristian
 # Nov. 1, 2023 - Wednesday:
+## Summary of Meeting:
+- Note: Stop doing Pull requests of just our names lol
+- Note: look into making a store session to make it so when a user closes the program, it doesn't log them out
+- Look into setting up the fire store data base (then pass the information to each of the members so we all can access it)
+
+## Progress of the previous week (what got finished and what didn't)
+- Successfully created the UI screens for: Login page, Home screen, View Item page
+- Able to pass a username from the login screen to the home screen.
+- Home screen is able to hold *test* items. if clicked on open the view item page\
+- Created the UI (but no functionality) of the image galley and change item logo page
+
+- DID NOT finish the Tag UI
+- DID NOT finish looking into / documentation of fire store
+- 
+# Main things to get done this week:
+
+
+ 
+
+### Attendance:
+- Cohen
+- Karl
+- Silin
+- Anurag
+- Aryan
+
 
 
    
