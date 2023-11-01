@@ -126,7 +126,7 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - Silin
 - Anurag
 - Aryan
-
+- Tristan
 
 
    
