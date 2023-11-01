@@ -117,12 +117,8 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - UPDATE the IMAGE GALLERY to allow us to traverse to it ( Karl )
 - UPDATE the CHANGE LOGO page to allow us to traverse to it ( Karl )
 - UPDATE the HOMEPAGE and general UI overhaul ( Karl )
-- CREATE the TAG UI and functionality (make it so we can "click" to get to this page) ( Tristan )
-- CREATE the base of the firestore ( Anurag, Aryan, Tristan, Cohen )
-
-
-
- 
+- CREATE the TAG UI and functionality (make it so we can "click" to get to this page aswell) ( Tristan )
+- CREATE the base of the fire store ( Anurag, Aryan, Tristan, Cohen )
 
 ### Attendance:
 - Cohen
