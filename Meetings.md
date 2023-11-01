@@ -62,6 +62,13 @@
  - (Mention about pipelines for extra protection of the branches. they are called "called" actions
  - (These allow for the code to be tested / run before allowing for a pull, for extra security)
 
+## Recap of the week prior/ what got done and what didnt
+- we successfully created:
+    - User Class
+    - Item Class
+    - Tag Class
+    - ItemManager Class (late, but completed)
+- meeting attendance is iffy, but its a work in progress to get everyone to participate in skrims
 
 - Things to remember to add:
 - Add the JavaDoc for every function (excluding Tests and getters/setters)
@@ -79,6 +86,11 @@
 
 For specifications about what is needed to get done, please view the Wiki / Story board
 
+### Attendance:
+- Cohen
+- Karl
+- Silin
+- Tristian
 # Nov. 1, 2023 - Wednesday:
 
 
