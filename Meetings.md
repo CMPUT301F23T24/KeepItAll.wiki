@@ -96,12 +96,13 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - Note: Stop doing Pull requests of just our names lol
 - Note: look into making a store session to make it so when a user closes the program, it doesn't log them out
 - Look into setting up the fire store data base (then pass the information to each of the members so we all can access it)
+- Push more often if we can
 
 ## Progress of the previous week (what got finished and what didn't)
 - Successfully created the UI screens for: Login page, Home screen, View Item page
 - Able to pass a username from the login screen to the home screen.
 - Home screen is able to hold *test* items. if clicked on open the view item page\
-- Created the UI (but no functionality) of the image galley and change item logo page
+- Created the UI of the image galley and change item logo page
 
 - DID NOT finish the Tag UI
 - DID NOT finish looking into / documentation of fire store
@@ -109,13 +110,16 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 
 
 - FINISH the user registration / unique user login ( Cohen )
-- FINISH the ability to CREATE a new item, and add it to our item Manager (visible on the home screen)
-- FINISH the ability to EDIT an item
-- UPDATE the UML, CRC, and STORYBOARD diagrams
-- UPDATE the DELETE to have a visual indicator (or if we wanna be extra, a little drop-down for it lol)
-- UPDATE the IMAGE GALLERY to allow us to traverse to it
-- UPDATE the CHANGE LOGO page to allow us to traverse to it
-- CREATE the TAG UI and functionality (make it so we can "click" to get to this page)
+- FINISH the ability to CREATE a new item, and add it to our item Manager (visible on the home screen) ( Silin )
+- FINISH the ability to EDIT an item ( Silin )
+- UPDATE the UML, CRC, and STORYBOARD diagrams ( Anurag, Aryan )
+- UPDATE the DELETE to have a visual indicator (or if we wanna be extra, a little drop-down for it lol) ( Karl )
+- UPDATE the IMAGE GALLERY to allow us to traverse to it ( Karl )
+- UPDATE the CHANGE LOGO page to allow us to traverse to it ( Karl )
+- UPDATE the HOMEPAGE and general UI overhaul ( Karl )
+- CREATE the TAG UI and functionality (make it so we can "click" to get to this page) ( Tristan )
+- CREATE the base of the firestore ( Anurag, Aryan, Tristan, Cohen )
+
 
 
  
