@@ -6,7 +6,7 @@ To see our diagrams, please view [[https://github.com/CMPUT301F23T24/KeepItAll/w
 
 ## Wiki Navigation:
 * Object-Oriented Design Page: UML and CRC cards can be found here.
-* [Developer Name] Page: You can find each developer's bi-weekly updates regarding the work they've done for our project here.
+* Bi-Weekly Check-in Page: You can find each developer's bi-weekly updates regarding the work they've done for our project here.
 * Meetings Page: Weekly meeting summaries can be found here where we talk about which tasks are needed to be done by the following week.
 
 ## Features
