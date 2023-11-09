@@ -149,7 +149,6 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 # Things to get done before friday
 
 - Finalize Edit Item [along with syncing to database] (Silin, Cohen)
-- Finalize Edit Item [along with syncing to database] (Silin, Cohen)
 - UML, CRC, STORY BOARD needs to be updated!!!!!!!!!!! <--- <--- XXXXXX <---- <------
 - CRC ( Silin )
 - UML ( KARL )
@@ -157,8 +156,7 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 - Refine the project backlog (each person do your own). if you finished an "issue" go to the backlog and put extra info on it
 - build test cases (each person do there own please). any class you made. do it
 - review the sprint planning
-- Refine the project backlog (each person do your own). if you finished an "issue" go to the backlog and put extra info on it
-- build test cases (each person do there own please). any class you made. do it
+
 
 ### Attendance:
 - Cohen
