@@ -129,4 +129,23 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - Tristan
 
 # Nov. 8, 2023 - Wednesday:
+
+## Summary of Meeting:
+
+Went over our past project part. need to prioritize our CRC cards and refine backlog
+
+## Things finished from last weeks goals:
+- FINISHED the user registration / unique user login ( Cohen )
+- FINISHED the ability to CREATE a new item, and add it to our item Manager (visible on the home screen) ( Silin )
+- FINISHED the ability to EDIT an item ( Silin )
+- NOT FINISHED the UML, CRC, and STORYBOARD diagrams ( Anurag, Aryan )
+- UPDATEED the DELETE to have a visual indicator (or if we wanna be extra, a little drop-down for it lol) ( Karl )
+- NEARLY FINISHED IMAGE GALLERY to allow us to traverse to it ( Anurag, Aryan)
+- NEARLY FINISHED the CHANGE LOGO page to allow us to traverse to it ( Anurag, Aryan)
+- FINISHED the HOMEPAGE and general UI overhaul ( Karl )
+- NOT FINISHED the TAG UI and functionality (make it so we can "click" to get to this page aswell) ( Tristan )
+- FINISHED the base of the fire store ( Cohen )
+
+# Things to get done before friday
+
    
