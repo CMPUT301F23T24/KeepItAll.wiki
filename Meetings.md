@@ -128,5 +128,5 @@ For specifications about what is needed to get done, please view the Wiki / Stor
 - Aryan
 - Tristan
 
-
+# Nov. 8, 2023 - Wednesday:
    
