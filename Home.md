@@ -55,7 +55,6 @@ Role | Name | Personal Documents
 Developer | Cohen Calvert | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Cohen-Calvert]]
 Developer | Silin Song | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Silin-Song]]
 Developer | Karl Vinuya | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Karl-Vinuya]]
-Developer | Tristan Asis | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Tristan-Asis]]
 Developer | Aryan Jaggi | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Aryan-Jaggi]]
 Developer | Anurag C | [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Anurag-C]]
 <!--EndFragment-->
