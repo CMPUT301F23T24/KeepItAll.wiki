@@ -11,6 +11,13 @@ These can be viewed by looking at our OOP design page and viewing the ladder hal
 - View your active list of items
 - press the Delete button to toggle "delete" mode, where you can select multiple items and delete everything selected (synced to the database)
 - press the Add button to traverse to our add item screen!
+- Add item details to create an item and then press the Save icon in the top right to save your new item (which will be saved in the database in your account)
+- At the buttom of the home screen, the sum total cost of all your items will be displayed
+- There is also a search and sort buttons, however those will be implemented in the final release!
+- Click on an item within the home screen to view its properties, here you will see all the information you entered within the item
+- Clicking on the Edit symbol in the top right will allow for you to edit the properties of an item (however, this is currently not-synced to the database, but will be done for the final release)
+- You can also click the icon of the item to traverse to a page to allow you to change the items image aswell ( not syncd to database yet )
+
 # 3) Code Documentation:
 
 # 4) Test Cases:
