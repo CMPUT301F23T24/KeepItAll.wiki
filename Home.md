@@ -4,6 +4,12 @@ KeepItAll is our new Data storage app which allows a user to Manage all of their
 ## Project Part 2 - Deliverables
 To see our diagrams, please view [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
 
+## Project Part 3 - Deliverables
+
+To see our deliverables, please view:
+[[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Project-Part-3-%E2%80%90%E2%80%90-Half%E2%80%90Way-Checkpoint]]
+
+
 ## Wiki Navigation:
 * Object-Oriented Design Page: UML and CRC cards can be found here.
 * Bi-Weekly Check-in Page: You can find each developer's bi-weekly updates regarding the work they've done for our project here.
