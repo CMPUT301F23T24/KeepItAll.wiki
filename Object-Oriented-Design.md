@@ -3,10 +3,18 @@ When planning KeepitAll, these are upcoming diagrams represent our foundation to
 The UML diagram and CRC cards lay out the basis in which our apps source code will run.
 
 # Unified Modeling Language (UML) Diagram
+## Part 2
 ![KeepItAll UML_CRC](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/191ae402-d014-4f8c-953f-1e59e6509f11)
 
+## Part3
+![KeepItAll UML](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/c5bcd008-bef1-4b59-9710-9f5bbbafd521)
+
 # CRC Cards
+## Part 2
 ![CRC Card](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/39471519-d689-4b38-b778-6ba4738ad1aa)
+
+##Part 3
+![KeepItAll CRC](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/b81694e6-67d0-4e80-85eb-799db6b8c6ff)
 
 # User Interface Mockups and Storyboard Sequences
 Please zoom in the page to view the image more distinctly.
