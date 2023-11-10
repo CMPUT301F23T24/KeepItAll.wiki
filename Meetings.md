@@ -164,3 +164,6 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 - Silin
 - Anurag
 - Aryan
+
+# Nov. 9, 2023 - Thursday (Pre-emptive due date for part 2):
+
