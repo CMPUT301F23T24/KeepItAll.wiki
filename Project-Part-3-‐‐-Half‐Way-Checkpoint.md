@@ -31,8 +31,14 @@ These can be viewed by looking at our OOP design page and viewing the ladder hal
 - As we finish and pull updates to our app, we work through these based off story points, priorities, and specific developer timeframes.
 - We typically connect these to our sprint planning, as we attempt to keep constant progress working through the stories and requirements
 # 7) User Interface Mockups and Storyboard Sequences:
-
+- We are actually very happy with the current state of our UI. each currently accessible page has a close to final UI design
+- We have designed to take the approach of having good UI for each accessible part of our app, rather than having access to the entire app with broken and non-working UI
+- As we add our next primarily classes for Scanning and Photographs, we will be adding the UI for them
 # 8) Sprint Planning and Reviews:
+- We created a simple scrum meeting plan at the start of our app. we have been having two different primarily meetings, our main meetings and our Bi-Weekly meetings.
+- Weekly meetings take place on Wednesday, and is when we all meet up, discuss what we got done, what didnt get done, and what we want to try to get done for the following week. this is also when we would classify stuff as "due" to ensure that by the next weekly meeting we could start.
+- Secondly we had Bi-weekly meetings which we used as a form of "check-in" this would allow for members of the group to let the rest of the group know how progress on their part of the app is going, and if they are behind or need help with something.
+- For logs of each members contribution to these meetings, please view
 
 # 9) Demonstration::
 
