@@ -19,9 +19,11 @@ These can be viewed by looking at our OOP design page and viewing the ladder hal
 - You can also click the icon of the item to traverse to a page to allow you to change the items image aswell ( not syncd to database yet )
 
 # 3) Code Documentation:
-
+- Code has been well documented to explain the purpose of each function, and what complex parts of each function are doing. Each class and function also are filled with proper javadoc to allow for easier viewing of the functions and proper conventions
 # 4) Test Cases:
-
+- Each Relevant class and UI has been vividly tested to account for many different possible situations
+- Due to the nature of our app being connected to firestore, we have some of our Function JUnit tests within the ( androidTest ) folder to allow them access to the android system. this allows us to properly tests our system including the ability to access our database
+- getters and Setters are not tested, as there is simply no logic to test within them
 # 5) Object-Oriented Design:
 
 # 6) Product Backlog:
