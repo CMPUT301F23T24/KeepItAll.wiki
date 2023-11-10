@@ -39,7 +39,12 @@ These can be viewed by looking at our OOP design page and viewing the ladder hal
 - Weekly meetings take place on Wednesday, and is when we all meet up, discuss what we got done, what didnt get done, and what we want to try to get done for the following week. this is also when we would classify stuff as "due" to ensure that by the next weekly meeting we could start.
 - Secondly we had Bi-weekly meetings which we used as a form of "check-in" this would allow for members of the group to let the rest of the group know how progress on their part of the app is going, and if they are behind or need help with something.
 - For logs of each members contribution to these meetings, please view
-
+- Meetings: [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Meetings]]
+- Bi-weekly: [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Bi%E2%80%90Weekly-Check%E2%80%90Ins]]
 # 9) Demonstration::
-
+- We plan to demo our App to the TA
 # 10) Tool use:
+- we actively use discord commits and a saftey "pull request" system to ensure quality code is always added to our app
+- in order for any code to reach our primary code, we must have another member of the group view it. this allows for feedback and quality control for our project
+- we also use the issue system and backlog to track what work needs to get done
+- Discord was our primary source for Scrum meetings, but we have recently started to transfer the information over to our Meeting wiki
