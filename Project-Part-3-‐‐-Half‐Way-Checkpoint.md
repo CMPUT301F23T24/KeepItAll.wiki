@@ -25,9 +25,11 @@ These can be viewed by looking at our OOP design page and viewing the ladder hal
 - Due to the nature of our app being connected to firestore, we have some of our Function JUnit tests within the ( androidTest ) folder to allow them access to the android system. this allows us to properly tests our system including the ability to access our database
 - getters and Setters are not tested, as there is simply no logic to test within them
 # 5) Object-Oriented Design:
-
+- Based off the feedback we have gotten in the previous part, we have well expanded our OOD. to view all our changes, please view the ladder half of this page. [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Object-Oriented-Design]]
 # 6) Product Backlog:
-
+- We have kept an active backlog of our work through the use of issues. We designate the stories (and other needed specifications we see that we need) as issues and attach them to our backlog
+- As we finish and pull updates to our app, we work through these based off story points, priorities, and specific developer timeframes.
+- We typically connect these to our sprint planning, as we attempt to keep constant progress working through the stories and requirements
 # 7) User Interface Mockups and Storyboard Sequences:
 
 # 8) Sprint Planning and Reviews:
