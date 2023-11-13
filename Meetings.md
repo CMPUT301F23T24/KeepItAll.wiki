@@ -67,7 +67,7 @@
     - User Class
     - Item Class
     - Tag Class
-    - ItemManager Class (late, but completed)
+    - ItemManager Class 
 - meeting attendance is iffy, but its a work in progress to get everyone to participate in skrims
 
 - Things to remember to add:
