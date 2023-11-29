@@ -180,7 +180,7 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 
 # For the final Part, we moved out Skrum meetings to take place on Monday, and our finish goals were for Friday. so that is the format used going foreward
 
-# Monday November 13 - Skrum Planning
+# Monday November 20 - Skrum Planning
 (Logs taken from our discord server)
 With the upcoming Project Part 4, we have a fair bit of things we need to get done as we are fair bit behind, so I just made a short list of the main things we will be needing to get done in the next 17 days (yikes lol). so we will need to put in alot of time to make sure we get this done in a timely manner before finals
 
@@ -230,20 +230,20 @@ The last few weeks of our app, we have realistically had very small deadlines of
 ---
 
 ### Assigned Stores
-US 04.02.01 As an owner, I want to use photos from my photo gallery, and attach one or more photographs to an item of mine [Cohen]
-US 04.03.01 As an owner, I want to delete an attached photograph for an item of mine [Cohen]
-US 03.02.01 As an owner, I want to specify one or more tags for an item. [Silin]
-US 03.03.01 As an owner, I want to select items from the list of items and apply one or more tags to the selected items. [Silin]
-US 03.01.01 As an owner, I want to define tags that can be used to categorize items [Silin]
-US 02.07.01 As an owner, I want to filter the list of items by make. [Karl]
-US 02.06.01 As an owner, I want to filter the list of items by description keywords. [Karl]
-US 02.05.01 As an owner, I want to filter the list of items by date range [Karl]
-US 02.04.01 As an owner, I want to sort the list of items by date, description, make, or estimated value by ascending or descending order.  [Karl]
-US 05.02.01 As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information. [Aryan]
-US 05.01.01 As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera. [Aryan]
-Cleaning up old "completed" stories which we found issues and bugs with [Anurag]
+- US 04.02.01 As an owner, I want to use photos from my photo gallery, and attach one or more photographs to an item of mine [Cohen]
+- US 04.03.01 As an owner, I want to delete an attached photograph for an item of mine [Cohen]
+- US 03.02.01 As an owner, I want to specify one or more tags for an item. [Silin]
+- US 03.03.01 As an owner, I want to select items from the list of items and apply one or more tags to the selected items. [Silin]
+- US 03.01.01 As an owner, I want to define tags that can be used to categorize items [Silin]
+- US 02.07.01 As an owner, I want to filter the list of items by make. [Karl]
+- US 02.06.01 As an owner, I want to filter the list of items by description keywords. [Karl]
+- US 02.05.01 As an owner, I want to filter the list of items by date range [Karl]
+- US 02.04.01 As an owner, I want to sort the list of items by date, description, make, or estimated value by ascending or descending order.  [Karl]
+- US 05.02.01 As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information. [Aryan]
+- US 05.01.01 As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera. [Aryan]
+- Cleaning up old "completed" stories which we found issues and bugs with [Anurag]
 
-# Friday November 17
+# Friday November 24
 
 ## What got done during the Weeks goals
 - Main tag system setup and working with firestore (but needs to be slightly re-adjusted due to a missed requirement)
@@ -271,6 +271,94 @@ Cleaning up old "completed" stories which we found issues and bugs with [Anurag]
 - US 03.03.01 [We found an issue with how this was implemented]
 ### Extra Notes
 - Due to finals coming up, we will be having our next main distribution of work on Monday, to allow us time to prep for exams, and allow us to Tidy up any code that may be buggy from the current weeks Sprint
+
+
+# Monday November 27th
+
+Home Stretch of our project
+@Team Member 
+We are on the final stretch of finishing our app. this is the last week we have to work on this app, so lets work hard to get everything done by
+Friday Dec 1st, at 10pm. weekly updates written by Cohen
+----
+
+Here is a break down of what each person is expected of (and like always, if you have different ideas, or suggestions, please dont hesitate to speak up)
+
+
+## Karl 
+1)
+Please look into sorting and filtering by Item Tags. Silin did set up the tag system, so if you have question about how its set up, you can reach out to her
+
+2)
+Could you please Look into updating the UML and CRC diagrams with the finalized classes
+
+3) if time, could you do a once over of the UI to make sure everything appears in one consistent Style
+
+## Silin 
+
+1)
+I noticed something with the tags when over viewing the story board. [see attached photo]. This feels like a weird extra case, but i dont think we are handling it. As i think we are treating tags "locally". we may need to add a global tag list within keepItAll to implement this. LMK what you think, cause it feels like a reaaalllly weird thing to do. because its refering to item*s* (i have no idea how difficult this will be to do lol)
+
+2)
+Once done, can you please aid in updating the CRC and UML diagrams
+
+## ARYAN_JAGGI 
+
+1)
+Scanning:
+So im a bit unsure by the wording of the scanning stories, but i think Adding an item might have actually been "more" than we needed to do?
+
+we need to get the serial number + description from a scanned image from a barcode, which im (pretty sure) you are already doing when adding an image... so if im honest im a bit confused on what else may need to be done with scanning lol. Just make sure there is proper java doc, and clean code. should be fast cause i think scanning is done? just add testing to it aswell
+
+2)
+Could you please Fix the Edit item functionality. it currently a) dosent properly update in the homescreen b) dosent sync to firestore
+
+## Anurag 
+
+1)
+could you please get the Change Logo page setup so it live updates to the homescreen. Also make it so the "options" allow the user to see what the icons themselfs look like.
+
+try to sync to firestore, but thats not a priority. my thought process is id rather have a fully working unsyncd feature, than a semi broken unsyncd feature lol
+
+2)
+Please Aid in the StoryBoard Revamp to the updated final UI
+
+
+## Cohen
+
+1) Photos need to be properly synced to the firestore database, and add Photo based testing
+
+2)
+Updating the Wiki:
+Moving all the check-in discussions, sprint worthflow, and Meeting information into the Wiki
+
+3)
+Updating the backlog[should be quick]. just doing a quick once over of the backlog to make sure everything looks good
+
+4)
+Aid Anurag in the Updating of the StoryBoard Diagrams
+
+### Stories we are working on this week:
+- US 03.05.01 As an owner, I want to filter the list of items by tags. [Karl]
+- US 03.04.01 As an owner, I want to sort the list of items by tags. [Karl]
+- US 03.03.01 As an owner, I want to select items from the list of items and apply one or more tags to the selected items. [Silin]
+- US 04.01.01 As an owner, I want to take photos using the camera from the app, and attach one or more photographs to an item of mine. [Cohen]
+- MISC Stories we created to aid in tracking our progress as we work through the projects
+
+
+# Wednesday November 29th
+
+## Quick checkin on the progress of each member for this weeks work
+
+### Cohen
+
+### Silin
+i created a select button on home page. when user click select button, it will let user select items that they want to apply tags. then a dialog with available tags will pop up. rn i am working on making it fetch all available tags, not just the ones associated with the selected items.
+when it works, i will work on testing
+### karl
+
+### Aryan
+
+### Anurag
 
 
 
