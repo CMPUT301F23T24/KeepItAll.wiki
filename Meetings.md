@@ -180,5 +180,57 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 
 # For the final Part, we moved out Skrum meetings to take place on Monday, and our finish goals were for Friday. so that is the format used going foreward
 
+# Monday November 13 - Skrum Planning
+(Logs taken from our discord server)
+With the upcoming Project Part 4, we have a fair bit of things we need to get done as we are fair bit behind, so I just made a short list of the main things we will be needing to get done in the next 17 days (yikes lol). so we will need to put in alot of time to make sure we get this done in a timely manner before finals
+
+Important Notes:
+At this point, since the Change logo page isnt fully working, it needs to be put on the back burner and saved as a final touchup screen. we dont have the time to work on it going foreward unless someone has extra time
+
+## Anurag
+Edit Item will also need to be finished / synced with firestore
+
+## Silin
+Tags:
+- Since Tristan dropped, and did not provide us any of the code he was suppose to do for this section over the 3 weeks he had for it, we need to essentially start from scratch
+
+- Review the tag class to make sure it has the intended functionality
+- Create the UI for the Tag page, which should allow the user to: Create a new tag, add a new tag, delete a tag, edit a tag (this can prolly be set up like Listy-City)
+- Allow the user to select multiple items and add Tags to them (this will need to be done on the home menu, and can probably be setup in a similair way to how we have the delete setup)
+Sorting / Filtering:
+
+## Karl
+- This is a big one, but i think which ever person does one, should do the other as they are VERY closely intertwined (maybe karl if you want to do this, as you set up the homepage and would probably have the best idea how to incorperate this system)
+- We need to search / filter by: Tag, make, date range, description (so im guessing key words), estimated value (probably above / below estimated value. aka decending / acending order)
+- Create the little UI buttons to allow for the UI to pick what they want to sort / filter by
+
+## Aryan
+Scanning:
+- We need to be able to scan a barcode and get the information from the barcode
+- Scan a number to auctually get the serial number from the picture
+- These you will also need to create extra backlog extries for smaller breakdown of the stories. im not gonna go into detail of what you need to do for this one, it should be pretty self explanitory lol
+## Cohen
+Photographs:
+- When we take a picture we need it saved to the Image Gallery (so we need Aryan / anurag to finish that, i cant remember who was assigned to it)
+- Add the UI button onto the View item page to allow a user to look into a specific items pictures, and add new pictures to that view from the image gallery
+- Just liek scanning, add custom entries to the backlog to track process
+# Each Member does it
+fireStore: 
+- Every single thing added from this point will need to be synced to firestore. mainly:
+- Tags / photos / edit item entries
+Final Stuff:
+Clean up of code
+UML / CRC / StoryBoard updates
+Testing (UI)
+Testing (Methods)
+Is all expected that each person contribute in their own way
+---
+The last few weeks of our app, we have realistically had very small deadlines of what has needed to get done, but over the next two weeks we need to expect to do way more than what was in the past, so ***PLEASE*** dont leave things to last minute. start early and lets get everything done
+
+React to Sections you could be interested to work on, and when everyone is back in town (on Sunday?) we can break things up more officially. if you have suggestions, please feel free to say
+---
+
+
+
 
 
