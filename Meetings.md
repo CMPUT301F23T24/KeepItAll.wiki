@@ -185,6 +185,7 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 With the upcoming Project Part 4, we have a fair bit of things we need to get done as we are fair bit behind, so I just made a short list of the main things we will be needing to get done in the next 17 days (yikes lol). so we will need to put in alot of time to make sure we get this done in a timely manner before finals
 
 Important Notes:
+[Planning organization done by Cohen]
 At this point, since the Change logo page isnt fully working, it needs to be put on the back burner and saved as a final touchup screen. we dont have the time to work on it going foreward unless someone has extra time
 
 ## Anurag
@@ -226,9 +227,52 @@ Testing (Methods)
 Is all expected that each person contribute in their own way
 ---
 The last few weeks of our app, we have realistically had very small deadlines of what has needed to get done, but over the next two weeks we need to expect to do way more than what was in the past, so ***PLEASE*** dont leave things to last minute. start early and lets get everything done
-
-React to Sections you could be interested to work on, and when everyone is back in town (on Sunday?) we can break things up more officially. if you have suggestions, please feel free to say
 ---
+
+### Assigned Stores
+US 04.02.01 As an owner, I want to use photos from my photo gallery, and attach one or more photographs to an item of mine [Cohen]
+US 04.03.01 As an owner, I want to delete an attached photograph for an item of mine [Cohen]
+US 03.02.01 As an owner, I want to specify one or more tags for an item. [Silin]
+US 03.03.01 As an owner, I want to select items from the list of items and apply one or more tags to the selected items. [Silin]
+US 03.01.01 As an owner, I want to define tags that can be used to categorize items [Silin]
+US 02.07.01 As an owner, I want to filter the list of items by make. [Karl]
+US 02.06.01 As an owner, I want to filter the list of items by description keywords. [Karl]
+US 02.05.01 As an owner, I want to filter the list of items by date range [Karl]
+US 02.04.01 As an owner, I want to sort the list of items by date, description, make, or estimated value by ascending or descending order.  [Karl]
+US 05.02.01 As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information. [Aryan]
+US 05.01.01 As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera. [Aryan]
+Cleaning up old "completed" stories which we found issues and bugs with [Anurag]
+
+# Friday November 17
+
+## What got done during the Weeks goals
+- Main tag system setup and working with firestore (but needs to be slightly re-adjusted due to a missed requirement)
+- Main Photo System setup, but not synced with firestore due to issues with saving images
+- Main Scanning system setup and implemented (scan to add a new item)
+- Sorting AND filtering implemented (for everything except TAGs). 
+- Search system implemented
+- Scanning and Photo buttons added to the home screen (photo button is broken currently)
+### Stories Completed
+- US 04.02.01
+- US 04.03.01
+- US 03.02.01
+- US 03.01.01
+- US 02.07.01
+- US 02.06.01
+- US 02.05.01
+- US 02.04.01
+- US 05.02.01
+- US 05.01.01
+## What did NOT get done during the weeks goals
+- Edit item not currently fixed
+- Change logo currently not fixed
+
+### Stories not done
+- US 03.03.01 [We found an issue with how this was implemented]
+### Extra Notes
+- Due to finals coming up, we will be having our next main distribution of work on Monday, to allow us time to prep for exams, and allow us to Tidy up any code that may be buggy from the current weeks Sprint
+
+
 
 
 
