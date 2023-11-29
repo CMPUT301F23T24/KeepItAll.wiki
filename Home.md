@@ -9,6 +9,10 @@ To see our diagrams, please view [[https://github.com/CMPUT301F23T24/KeepItAll/w
 To see our deliverables, please view:
 [[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Project-Part-3-%E2%80%90%E2%80%90-Half%E2%80%90Way-Checkpoint]]
 
+## Project Part 4 - Deliverables (Final Submission)
+
+To see our deliverables, please view:
+[[https://github.com/CMPUT301F23T24/KeepItAll/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Submission]]
 
 ## Wiki Navigation:
 * Object-Oriented Design Page: UML and CRC cards can be found here.
