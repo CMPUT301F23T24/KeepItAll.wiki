@@ -166,4 +166,19 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 - Aryan
 
 # Nov. 9, 2023 - Thursday (Pre-emptive due date for part 2):
+## Things that we got finished
+- The core of our code based deliverables for our app
+- Working prototype with all the desired functionality, as of the home page
+
+## Things that need to get finished before official due date
+- UML Diagram updates [Karl + Silin]
+- CRC Card Updates [Karl + Silin]
+- StoryBoard Updates [Cohen]
+- Backlog updates [Each person do their own]
+- Create backlog updates for the final part [Cohen]
+
+
+# For the final Part, we moved out Skrum meetings to take place on Monday, and our finish goals were for Friday. so that is the format used going foreward
+
+
 
