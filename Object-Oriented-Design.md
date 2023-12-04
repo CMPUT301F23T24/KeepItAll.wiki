@@ -36,7 +36,8 @@ Please zoom in the page to view the image more distinctly.
 ![Storyboard](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/f971a158-c07e-421a-bcfc-8bc1320625f4)
 
 ## Part 4
-![image](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/51c740f5-3b46-4070-ab95-04eac9cb76c8)
+![KeepItAll](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/9860f09d-fdc6-4dd0-8d76-b7b23d00ad56)
+
 
 
 References for images taken:
