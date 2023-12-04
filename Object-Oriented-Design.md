@@ -35,9 +35,9 @@ Please zoom in the page to view the image more distinctly.
 ## Part 3
 ![Storyboard](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/f971a158-c07e-421a-bcfc-8bc1320625f4)
 
-## Part 
+## Part 4
 ![image](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/51c740f5-3b46-4070-ab95-04eac9cb76c8)
-4
+
 
 References for images taken:
 treasure chest:
