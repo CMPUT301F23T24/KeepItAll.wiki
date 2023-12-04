@@ -1,6 +1,8 @@
 # Our Design
 When planning KeepitAll, these are upcoming diagrams represent our foundation to our Object oriented design.
 The UML diagram and CRC cards lay out the basis in which our apps source code will run.
+# Link to CRC and UML:
+https://miro.com/app/board/uXjVNb8l0Yg=/
 
 # Unified Modeling Language (UML) Diagram
 ## Part 2
@@ -8,6 +10,10 @@ The UML diagram and CRC cards lay out the basis in which our apps source code wi
 
 ## Part3
 ![KeepItAll UML](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/5b35f072-e80f-4131-a3bc-45196d06ccc8)
+
+## Part 4
+![KeepItAll UML_CRC](https://github.com/CMPUT301F23T24/KeepItAll/assets/106904498/d3157684-fc6c-4952-911a-efc2c79e76db)
+
 
 # CRC Cards
 ## Part 2
@@ -17,6 +23,8 @@ The UML diagram and CRC cards lay out the basis in which our apps source code wi
 ![KeepItAll CRC](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/de9bb518-4029-442b-a52c-f29886de7e8f)
 
 ## Part 4
+![KeepItAll UML_CRC (1)](https://github.com/CMPUT301F23T24/KeepItAll/assets/106904498/ccd1e6a9-15fa-4bce-8307-d7301314292d)
+
 
 # User Interface Mockups and Storyboard Sequences
 Please zoom in the page to view the image more distinctly.
