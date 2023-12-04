@@ -178,6 +178,10 @@ Went over our past project part. need to prioritize our CRC cards and refine bac
 - Create backlog updates for the final part [Cohen]
 
 
+
+
+# Part 4 (final)
+
 # For the final Part, we moved out Skrum meetings to take place on Monday, and our finish goals were for Friday. so that is the format used going foreward
 
 # Monday November 20 - Skrum Planning
@@ -350,16 +354,34 @@ Aid Anurag in the Updating of the StoryBoard Diagrams
 ## Quick checkin on the progress of each member for this weeks work
 
 ### Cohen
+Backlog- mostly done and cleaned up, just need people do do their individual entries
 
+Wiki- Wiki meetings mostly setup except for the final stuff. But I'll do a final run-through and write up once the diagrams are finished
+
+Storyboard: finishes a heavy majority of it. All that's let's is scanning, and a few photo replacements, but im leaving that to Anurag
+
+Photos: fully working and implemented with firebase. Will push by tonight
 ### Silin
 i created a select button on home page. when user click select button, it will let user select items that they want to apply tags. then a dialog with available tags will pop up. rn i am working on making it fetch all available tags, not just the ones associated with the selected items.
 when it works, i will work on testing
 ### karl
-
+finished uml, crc is almost done but i think it may need more information
 ### Aryan
-
+Me and Anurag looked into the OCR thing and had started working on it but upon discussion with the TA, I am doing the barcode thing with description only( the same which I did with serial number) as we can have our own custom barcodes so study on OCR got wasted lol. was figuring out a way to update images instead of options in changeLogo and have started on EditPage as well. 
+will be mostly done by everything by Saturday
 ### Anurag
+Almost done with changeLogo as assigned. Was helping Aryan in scanning since it was getting out of hands, lol. He’s also working on it and will be done soon. After changeLogo, I will immediately start with the storyboard and will discuss what needs to be done with Cohen. Aiming to push everything by tomorrow so we get time to encounter any last minute issues on Sunday, hopefully not
 
+# Friday Dec 1st
+
+## What got finished?
+Everything!! all of our copy base is fully updated and working. good job team
+- US 03.05.01
+- US 03.04.01
+- US 03.03.01
+- US 04.01.01
+
+All fully completed. UML, CRC, and Storyboard are fully updated and properly stored on the wiki page. This weekend we will simply clean up any lose ends, and make sure everything is fully prepared for Monday. no offical "stories" are assigned this week, as we are done them all.
 
 
 
