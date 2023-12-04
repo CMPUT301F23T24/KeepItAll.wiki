@@ -1,7 +1,7 @@
 # Our Design
 When planning KeepitAll, these are upcoming diagrams represent our foundation to our Object oriented design.
 The UML diagram and CRC cards lay out the basis in which our apps source code will run.
-# Link to CRC and UML:
+# Link to CRC and UML
 https://miro.com/app/board/uXjVNb8l0Yg=/
 
 # Unified Modeling Language (UML) Diagram
