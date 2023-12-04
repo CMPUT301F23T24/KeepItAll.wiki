@@ -16,6 +16,8 @@ The UML diagram and CRC cards lay out the basis in which our apps source code wi
 ## Part 3
 ![KeepItAll CRC](https://github.com/CMPUT301F23T24/KeepItAll/assets/122081936/de9bb518-4029-442b-a52c-f29886de7e8f)
 
+## Part 4
+
 # User Interface Mockups and Storyboard Sequences
 Please zoom in the page to view the image more distinctly.
 
@@ -24,6 +26,8 @@ Please zoom in the page to view the image more distinctly.
 
 ## Part 3
 ![Storyboard](https://github.com/CMPUT301F23T24/KeepItAll/assets/145698097/f971a158-c07e-421a-bcfc-8bc1320625f4)
+
+## Part 4
 
 References for images taken:
 treasure chest:
