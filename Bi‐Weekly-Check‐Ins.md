@@ -137,6 +137,29 @@ https://github.com/CMPUT301F23T24/KeepItAll/issues
 ### Tristan:
 * Sorry for the late check-in. I’m still doing the tag menu. Hopefully finish by tomorrow or Wednesday.
 
+# November 10, 2023 - Friday: Reading Week / NO CHECK-IN
+# November 13, 2023 - Monday: Reading Week / NO CHECK-IN
+# November 17, 2023 - Friday: Reading Week / NO CHECK-IN
+# November 21, 2023 - Monday: NO CHECK-IN as meeting has not commenced for the following week yet.
+
+# November 24, 2023 - Friday:
+### Karl:
+* I started working on search/filter, it works for name, description keywords, and make for now.
+
+### Anurag/Aryan:
+* Worked on scanning functionality. Not fully working. Camera’s having a problem and will continue working on it to get it done asap.
+
+### Cohen:
+* Created a way for the user to take pictures can also access the phones gallery, and select up to n photos and pulls them into a list.
+
+### Silin:
+* Works done:
+1. created add tag UI
+2. created view tag UI
+3. created tag testing
+4. create TagsManager 
+5. created TagsManager testing
+
 
 
 
