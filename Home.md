@@ -47,7 +47,11 @@ Delete Photos: Remove any attached photograph from an item.
 ### 5. Scanning
 Serial Number Detection: Automatically recognize serial numbers from photos taken by the app.\
 Barcode Recognition: Detect product barcodes to auto-fill product description and details.
+
+
 <img width="305" alt="barcode1" src="https://github.com/CMPUT301F23T24/KeepItAll/assets/95205707/da10ba5a-815c-46d2-9578-fd1466e30e55">
+
+
 <img width="296" alt="barcode2" src="https://github.com/CMPUT301F23T24/KeepItAll/assets/95205707/5d70cbfc-2c54-4739-b6c4-78fed1700b3c">
 
 
