@@ -58,3 +58,14 @@ These are all of the features of the app!
 - in order for any code to reach our primary code, we must have another member of the group view it. this allows for feedback and quality control for our project
 - we also use the issue system and backlog to track what work needs to get done
 - Discord was our primary source for Scrum meetings, but we have recently started to transfer the information over to our Meeting wiki
+
+
+#11)
+
+CUSTOM BARCODES FOR  SCANNING PURPOSES-
+
+
+<img width="305" alt="barcode1" src="https://github.com/CMPUT301F23T24/KeepItAll/assets/95205707/231b674b-9095-4115-b6ce-8cf4cc6afc32">
+
+
+<img width="296" alt="barcode2" src="https://github.com/CMPUT301F23T24/KeepItAll/assets/95205707/58814cd5-fa9d-47e4-9854-bf25b6e2f1b5">
